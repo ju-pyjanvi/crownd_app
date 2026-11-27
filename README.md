@@ -13,7 +13,7 @@
 
 *Real Buyers • Real Posts • Instagram-Verified Cashback • Dual Creator & Brand Experience • FastAPI Backend*
 
-🔴 **LIVE BACKEND** — https://crownd3.onrender.com/ &nbsp;|&nbsp; 📱 **MOBILE REPO** — https://github.com/ju-pyjanvi/crownd_app &nbsp;|&nbsp; 🌐 **WEB REPO** — https://github.com/ju-pyjanvi/Crownd_Final
+🔴 **LIVE WEBSITE** — https://crownd3.onrender.com/ &nbsp;|&nbsp; 📱 **MOBILE REPO** — https://github.com/ju-pyjanvi/crownd_app &nbsp;|&nbsp; 🌐 **WEB REPO** — https://github.com/ju-pyjanvi/Crownd_Final
 
 📊 **PITCH DECK** — https://drive.google.com/file/d/1f2fkKyGfWk420u_qOf79_BoVtlaq075y/view?usp=sharing
 
